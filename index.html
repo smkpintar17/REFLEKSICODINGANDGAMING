@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>REFLEKSI CODING - 20 LEVEL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-shape shape-1"></div>
+  <div class="bg-shape shape-2"></div>
+
+  <main class="app">
+    <section id="startScreen" class="screen active">
+      <div class="hero-card">
+        <div class="badge">🎮 ICE BREAKING • CODING</div>
+        <h1>REFLEKSI<br><span>CODING QUEST</span></h1>
+        <p class="lead">HTML • CSS • JavaScript</p>
+        <p class="desc">Selesaikan 20 level mini-game untuk menguji logika, kreativitas, dan pemahaman coding.</p>
+
+        <div class="student-form">
+          <label for="studentName">Nama Siswa</label>
+          <input id="studentName" type="text" maxlength="60" placeholder="Masukkan nama lengkap">
+
+          <label for="studentAbsen">Nomor Absen</label>
+          <input id="studentAbsen" type="number" min="1" max="99" placeholder="Contoh: 12">
+
+          <button id="startBtn" class="primary-btn">🚀 MULAI LEVEL 1</button>
+          <p class="small">Progress tersimpan otomatis di browser perangkat ini.</p>
+        </div>
+      </div>
+
+      <div class="info-grid">
+        <div><b>20</b><span>LEVEL</span></div>
+        <div><b>3</b><span>MATERI</span></div>
+        <div><b>🏆</b><span>SERTIFIKAT HASIL</span></div>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="screen">
+      <header class="game-header">
+        <div>
+          <div class="mini-title">CODING QUEST</div>
+          <h2 id="levelTitle">Level 1</h2>
+        </div>
+        <div class="student-chip">
+          <span id="studentDisplay"></span>
+          <button id="quitBtn" title="Keluar">×</button>
+        </div>
+      </header>
+
+      <div class="progress-wrap">
+        <div class="progress-info">
+          <span id="progressText">Level 1 / 20</span>
+          <span id="scoreText">Skor: 0</span>
+        </div>
+        <div class="progress-bar"><div id="progressBar"></div></div>
+      </div>
+
+      <div id="gameCard" class="game-card"></div>
+      <div id="feedback" class="feedback"></div>
+
+      <div class="game-actions">
+        <button id="nextBtn" class="primary-btn" disabled>LANJUT ➜</button>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="screen">
+      <div class="result-card">
+        <div class="trophy">🏆</div>
+        <div class="badge">LEVEL 20 SELESAI</div>
+        <h1>HEBAT, <span id="resultName"></span>!</h1>
+        <p class="desc">Kamu sudah menyelesaikan seluruh Refleksi Coding Quest.</p>
+
+        <div class="result-stats">
+          <div><b id="finalScore">0</b><span>SKOR</span></div>
+          <div><b id="correctCount">0</b><span>BENAR</span></div>
+          <div><b>20</b><span>LEVEL</span></div>
+        </div>
+
+        <div class="reflection-box">
+          <h3>💭 Refleksi Akhir</h3>
+          <p id="reflectionText"></p>
+          <label for="reflectionInput">Tulis refleksimu (opsional)</label>
+          <textarea id="reflectionInput" maxlength="500" placeholder="Apa yang paling kamu pelajari dari game ini?"></textarea>
+        </div>
+
+        <div class="save-box">
+          <h3>💾 Simpan Hasil</h3>
+          <p>Nama dan nomor absen sudah tersimpan otomatis di browser. Gunakan tombol di bawah untuk menyimpan rekap sebagai file yang dapat dikumpulkan.</p>
+          <div class="button-row">
+            <button id="saveJsonBtn" class="primary-btn">⬇️ SIMPAN JSON</button>
+            <button id="saveCsvBtn" class="secondary-btn">📊 SIMPAN CSV</button>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <button id="restartBtn" class="secondary-btn">🔄 MAIN LAGI</button>
+          <button id="homeBtn" class="ghost-btn">⌂ MENU UTAMA</button>
+        </div>
+        <p class="small">Untuk database terpusat antar-perangkat, hubungkan bagian penyimpanan ke Firebase/Supabase atau backend sekolah. GitHub Pages berfungsi sebagai hosting, bukan database.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
